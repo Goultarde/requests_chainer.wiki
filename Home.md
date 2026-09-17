@@ -4,6 +4,8 @@ Welcome to the requests_chainer wiki!
 
 Requests Chainer is a Burp Suite extension for building ordered HTTP request chains and reusing values extracted from earlier responses.
 
+![Requests Chainer interface](Requests-Chainer.png)
+
 Use this wiki as the practical documentation for installing the extension, chaining requests, configuring Intruder integration, and using scan helpers.
 
 ## Quick Links
